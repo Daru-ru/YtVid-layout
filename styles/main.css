@@ -1,0 +1,367 @@
+main {
+        width: 100%;
+        margin-top: 85px;
+
+        display: grid;
+        grid-template-columns: 600px 400px ;
+        grid-template-rows: auto;
+        grid-auto-flow: column;
+        justify-content: center;
+        gap: 1.5em;
+      }
+
+      @media (max-width: 1050px) {
+        main {
+          grid-template-columns: 600px 1fr;
+        }
+
+        .opt3 {
+          display: none;
+        }
+      }
+
+
+      .main-left-side {
+        padding-left: 16px;
+      }
+
+      .video-container {
+      
+      }
+
+      .video {
+        height: 350px;
+        background-color: gray;
+        border-radius: 10px;
+      }
+
+      .video-desc {
+        margin-top: 12px;
+      }
+
+      .video-title {
+        font-size: 20px;
+      }
+
+      .channel-name-profile {
+        display: flex;
+        align-items: center;
+        margin-right: 35px;
+      }
+
+      .channel-name-profile img {
+        width: 48px;
+        border-radius: 50%;
+        margin-right: 10px;
+      }
+
+      .channel-name .subs {
+        font-size: 12px;
+        color: gray;
+        margin-top: 2px;
+      }
+
+      .video-channel-container {
+        display: flex;
+        align-items: center;
+        margin-top: 8px;
+      }
+
+      .sub-button {
+        color: white;
+        background-color: black;
+        border: none;
+        padding: 12px 16px;
+        border-radius: 25px;
+        font-weight: 500;
+      }
+
+      .video-response-container {
+        display: flex;
+        align-items: center;
+        margin-top: 8px;
+      }
+
+      .like-button {
+        padding-top: 12px;
+        padding-right: 26px;
+        padding-bottom: 12px;
+        padding-left: 16px;
+        border: none;
+        border-bottom-left-radius: 25px;
+        border-top-left-radius: 25px;
+      }
+
+      .dislike-button img {
+        width: 15px;
+      }
+
+      .dislike-button {
+        padding: 10.5px 16px 10.5px 16px;
+        border: none;
+        margin-right: 8px;
+        border-bottom-right-radius: 25px;
+        border-top-right-radius: 25px;
+        border-left: 1px solid gray;
+      }
+
+      .share-button,
+      .download-button,
+      .sup-button {
+        padding: 12px 16px;
+        border: none;
+        border-radius: 25px;
+        margin-right: 8px;
+      }
+
+      .more-button img{
+        width: 20px;
+      }
+
+      .more-button {
+        padding: 8px 10px;
+        border-radius: 50%;
+        border: none;
+      }
+
+      .video-desc-text-container {
+        height: 200px;
+        margin-top: 8px;
+      }
+
+      .video-desc-text {
+        background-color: gray;
+        height: 100%;
+        border-radius: 15px;
+      }
+
+      .video-comments {
+        margin-top: 16px;
+      }
+
+      .video-comments-top {
+        display: flex;
+        align-items: center;
+      }
+
+      .comments-count {
+        font-size: 20px;
+        font-weight: 500;
+        margin-right: 60px;
+      }
+
+      .sort {
+        display: flex;
+        align-items: center;
+      }
+
+      .sort p {
+        font-size: 14px;
+        font-weight: 500;
+      }
+      
+      .sort img{
+        width: 30px;
+      }
+
+      .comment-input {
+        display: flex;
+        align-items: center;
+        margin-top: 16px;
+      }
+
+      .comment-input input {
+        border: none;
+        border-bottom: 1px solid gray;
+        flex: 1;
+
+      }
+
+      .comment-input img {
+        width: 40px;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+
+      .comment-block {
+        display: flex;
+        margin-top: 30px;
+      }
+      
+      .comment-block img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 12px;
+      }
+
+      .comment-block .name {
+        font-size: 14px;
+      }
+
+      .comment-block .time {
+        font-size: 12px;
+        margin-left: 5px;
+        color: gray;
+      }
+
+      .comment-block .comment {
+        font-size: 15px;
+        margin-bottom: 10px;
+      }
+
+      .comment-block button {
+        background-color: white;
+        border: 1px solid black;
+        padding: 8px 12px;
+        border-radius: 10px;
+      }
+
+      /* right section */
+      .main-right-side {
+        padding-right: 4px;
+      }
+
+      .video-ads {
+        grid-column: auto;
+      }
+
+      .ad-block {
+        border: 1px solid black;
+        max-width: 400px;
+        overflow: hidden;
+        
+        
+        border-radius: 15px;
+      }
+
+      .ad-cover {
+        height: 95px;
+        background-color: gray;
+      }
+
+      .ad-info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px;
+      }
+
+      .ad-info-right img {
+        width: 50px;
+        border-radius: 50%;
+        margin-right: 8px;
+      } 
+
+      .ad-info-right {
+        display: flex;
+        align-items: center;
+      }
+
+      .ad-name .name{
+        font-size: 16px;
+      }
+
+      .ad-name .web {
+        font-size: 12px;
+        font-weight: bold;
+      }
+
+      .ad-name .web span {
+        font-weight: normal;
+        color: gray;
+      }
+
+      .ad-info-left {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .ad-info-left .visit {
+        margin-right: 12px;
+        border: 1px solid black;
+        padding: 6px 10px;
+        border-radius: 15px;
+        color: white;
+        background-color: black;
+        cursor: pointer;
+      }
+
+      .ad-info-left .more,
+      .video-suggestions-top .more {
+        border: 1px solid black;
+        padding: 4px 9px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .ad-info-left .more:hover,
+      .video-suggestions-top .more:hover {
+        background-color: rgb(240,240,240);
+      }
+
+      .video-suggestions {
+        margin-top: 15px;
+      }
+
+      .video-suggestions-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 400px;
+        margin-bottom: 16px;
+      }
+
+      .video-suggestions-top .left {
+        display: flex;
+        font-size: 15px;
+        font-weight: 500;
+      }
+
+      .video-suggestions-top .option {
+        padding: 4px 8px;
+        color: white;
+        background-color: black;
+        border-radius: 10px;
+      }
+
+      .video-suggestions-top .opt1,
+      .video-suggestions-top .opt2 {
+        margin-right: 4px;
+      }
+
+      .video-suggestion-block {
+        max-width: 400px;
+        display: flex;
+        margin-top: 8px;
+      }
+
+      .video-thumbnail {
+        width: 140px;
+        height: 95px;
+        background-color: gray;
+        border-radius: 5px;
+        margin-right: 8px;
+      }
+
+      .video-info {
+        flex: 1;
+      }
+
+      .title-more img {
+        width: 20px;
+      }
+
+      .title-more {
+        display: flex;
+        font-size: 14px;
+        justify-content: space-between;
+      }
+
+      .video-info .channel-name,
+      .video-info .video-stat {
+        font-size: 12px;
+        color: gray;
+        margin-top: 5px;
+      }
