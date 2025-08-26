@@ -1,6 +1,8 @@
 main {
         width: 100%;
         margin-top: 85px;
+        padding-left: 12px;
+        padding-right: 12px;
 
         display: grid;
         grid-template-columns: 600px 400px ;
@@ -20,9 +22,43 @@ main {
         }
       }
 
+      @media (min-width: 766px) and (max-width: 930px) {
+        main {
+          display: flex;
+          flex-direction: column;
+          justify-content: start;
+        }
+
+        .channel-response-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+
+        .ad-block {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 765px) {
+        main {
+          display: flex;
+          flex-direction: column;
+          justify-content: start;
+        }
+
+        .channel-response-container {
+          display: flex;
+          flex-direction: column;
+          justify-content: baseline;
+        }
+
+        .ad-block {
+          max-width: 100%;
+        }
+      }
 
       .main-left-side {
-        padding-left: 16px;
       }
 
       .video-container {
@@ -223,12 +259,12 @@ main {
       }
 
       .video-ads {
-        grid-column: auto;
+        
       }
 
       .ad-block {
         border: 1px solid black;
-        max-width: 400px;
+        
         overflow: hidden;
         
         
@@ -309,7 +345,7 @@ main {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        max-width: 400px;
+        width: 100%;
         margin-bottom: 16px;
       }
 
